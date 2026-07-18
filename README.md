@@ -132,13 +132,6 @@ A two-page interactive dashboard translates the statistical findings into a stak
 - **Target future campaigns using income and prior response**, not just demographics broadly — both were shown to be statistically meaningful predictors of response, not just visually suggestive ones.
 - **Don't over-interpret small differences between campaign performance** — before concluding one past campaign "worked better" than another, this project's A/B test shows that most of those differences aren't statistically distinguishable from noise once you correct for running multiple comparisons.
 
----
-
-## 🖼️ Dashboard Preview
-
-*(Add screenshots of the Power BI Executive Summary and Customer & Campaign Insights pages here)*
-
----
 
 ## 🚀 Reproducing This Project
 
@@ -155,7 +148,3 @@ A two-page interactive dashboard translates the statistical findings into a stak
 `SQL` · `Data Cleaning` · `Relational Data Modeling (Star Schema)` · `Python (pandas, numpy)` · `Exploratory Data Analysis` · `Hypothesis Testing` · `Effect Size Estimation` · `A/B Testing` · `Multiple Comparison Correction` · `Confidence Intervals` · `Power BI` · `DAX` · `Business Storytelling`
 
 ---
-
-## 📬 Contact
-
-*(Add your name, LinkedIn, and email here)*
