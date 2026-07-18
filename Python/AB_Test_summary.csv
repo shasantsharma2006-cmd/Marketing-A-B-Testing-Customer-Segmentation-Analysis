@@ -1,0 +1,11 @@
+pair,p_raw,p_corrected,significant
+"('AcceptedCmp1', 'AcceptedCmp2')",3.015924951533369e-18,3.015924951533369e-17,True
+"('AcceptedCmp1', 'AcceptedCmp3')",0.2127056969568224,1.0,False
+"('AcceptedCmp1', 'AcceptedCmp4')",0.19239589470672247,1.0,False
+"('AcceptedCmp1', 'AcceptedCmp5')",0.25808937884252414,1.0,False
+"('AcceptedCmp2', 'AcceptedCmp3')",1.250779379143822e-22,1.250779379143822e-21,True
+"('AcceptedCmp2', 'AcceptedCmp4')",7.671112926085308e-23,7.671112926085309e-22,True
+"('AcceptedCmp2', 'AcceptedCmp5')",3.3181515095031916e-22,3.3181515095031915e-21,True
+"('AcceptedCmp3', 'AcceptedCmp4')",0.954175897059788,1.0,False
+"('AcceptedCmp3', 'AcceptedCmp5')",0.9081155347605108,1.0,False
+"('AcceptedCmp4', 'AcceptedCmp5')",0.8627471167170667,1.0,False

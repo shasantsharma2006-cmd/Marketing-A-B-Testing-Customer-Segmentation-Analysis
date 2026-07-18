@@ -1,0 +1,4 @@
+test,statistic,p_value,effect_size
+t-test: Response vs Total_Spending,10.756669481485478,1.6621413200428948e-285,0.7669339795581309
+ANOVA: Income_Group vs Total_Spending,1685.7043082373211,1.6621413200428948e-285,
+Chi-square: Income_Group vs Response,82.63569230308059,1.6621413200428948e-285,0.19323826432049188
